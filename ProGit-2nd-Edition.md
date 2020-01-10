@@ -19,3 +19,4 @@
 `$ git push origin v0.1.0 ` (tagname)  
 `$ git push origin --tags` (all tags)  
 `$ git checkout -b version1_branch v1.0.0` (create new branch start at v1.0.0)
+`$ git tag v0.1.2-lw` (lightweight tag)
