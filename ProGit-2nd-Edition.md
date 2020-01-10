@@ -7,4 +7,15 @@
 `$ git fetch origin` (fetch only)  
 `$ git pull origin ` (fetch and merge)  
 `$ git remote show origin`  
-`$ git push origin master`  
+`$ git push origin master` 
+
+## Tagging
+`$ git tag -l`  
+`$ git tag -l "v0.1.1*"`  
+`$ git tag -a v0.1.1 -m "first tag"` (annotated tag)  
+`$ git log --pretty=oneline` (check commit history)  
+`$ git tag -a v0.1.0 53e3b58e` (annotated tag with commit checksum)  
+`$ git show v0.1.0`  
+`$ git push origin v0.1.0 ` (tagname)  
+`$ git push origin --tags` (all tags)  
+`$ git checkout -b version1_branch v1.0.0` (create new branch start at v1.0.0)
