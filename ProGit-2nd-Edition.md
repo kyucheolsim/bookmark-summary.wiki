@@ -13,11 +13,11 @@
 **commit before tagging!!**  
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
-`$ git tag -a v0.1.1 -m "first tag"` (annotated tag)  
+`$ git tag -a v0.1.1 -m "first tag"` (annotated tag, tagger name/email/date/tagging message)  
 `$ git log --pretty=oneline` (check commit history)  
 `$ git tag -a v0.1.0 53e3b58e` (annotated tag with commit checksum)  
 `$ git show v0.1.0`  
 `$ git push origin v0.1.0 ` (tagname)  
 `$ git push origin --tags` (all tags)  
-`$ git checkout -b version1_branch v1.0.0` (create a new branch starting at v1.0.0)  
+`$ git checkout -b branch_v1.0.0 v1.0.0` (create a new branch starting at v1.0.0)  
 `$ git tag v0.1.2-lw` (lightweight tag)
