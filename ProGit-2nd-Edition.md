@@ -10,6 +10,7 @@
 `$ git push origin master` 
 
 ## Tagging
+**commit before tagging!!**  
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
 `$ git tag -a v0.1.1 -m "first tag"` (annotated tag)  
@@ -18,5 +19,5 @@
 `$ git show v0.1.0`  
 `$ git push origin v0.1.0 ` (tagname)  
 `$ git push origin --tags` (all tags)  
-`$ git checkout -b version1_branch v1.0.0` (create new branch start at v1.0.0)
+`$ git checkout -b version1_branch v1.0.0` (create a new branch starting at v1.0.0)  
 `$ git tag v0.1.2-lw` (lightweight tag)
