@@ -21,3 +21,7 @@
 `$ git push origin --tags` (all tags)  
 `$ git checkout -b branch_v1.0.0 v1.0.0` (create a new branch starting at v1.0.0)  
 `$ git tag v0.1.2-lw` (lightweight tag)
+
+## Aliases
+`$ git config --local alias.st status`  
+`$ git config --local alias.last 'log -1 HEAD'`
