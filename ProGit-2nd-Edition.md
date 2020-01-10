@@ -13,14 +13,14 @@
 **commit before tagging!!**  
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
-`$ git tag -a v0.1.1 -m "first tag"` (create an annotated tag, tagger name/email/date/tagging message)  
+`$ git tag -a v0.1.1 -m "first tag"` (annotated tag, tagger name/email/date/tagging message)  
 `$ git log --pretty=oneline` (check commit history)  
-`$ git tag -a v0.1.0 53e3b58e` (create an annotated tag with a specific commit checksum)  
+`$ git tag -a v0.1.0 53e3b58e` (annotated tag with a specific commit checksum)  
 `$ git show v0.1.0`  
 `$ git push origin v0.1.0 ` (push a tag)  
 `$ git push origin --tags` (push all tags)  
 `$ git checkout -b branch_v1.0.0 v1.0.0` (create a new branch starting at v1.0.0)  
-`$ git tag v0.1.2-lw` (create a lightweight tag)
+`$ git tag v0.1.2-lw` (lightweight tag)
 
 ## Aliases
 `$ git config --local alias.st status`  
