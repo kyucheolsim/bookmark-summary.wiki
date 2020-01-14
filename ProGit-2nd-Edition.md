@@ -24,4 +24,5 @@
 
 ## Aliases
 `$ git config --local alias.st status`  
-`$ git config --local alias.last 'log -1 HEAD'`
+`$ git config --local alias.last 'log -1 HEAD'`  
+`$ git config --local alias.pretty 'log --pretty=oneline'`
