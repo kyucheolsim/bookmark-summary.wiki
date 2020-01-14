@@ -13,7 +13,7 @@
 **commit before tagging!!**  
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
-`$ git tag -a v0.1.1 -m "first tag"` (annotated tag, tagger name/email/date/tagging message)  
+`$ git tag -a v0.1.1 -m "first tag"` (annotated tag, shows tagger name/email/date/tagging message)  
 `$ git log --pretty=oneline` (check commit history)  
 `$ git tag -a v0.1.0 53e3b58e` (annotated tag with a specific commit checksum)  
 `$ git show v0.1.0`  
