@@ -42,6 +42,7 @@
 
 ## Tagging
 **commit before tagging!!**  
+
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
 \> _show tag list_  
@@ -73,6 +74,8 @@
 \> _delete a tag_  
 
 ## Branches
+**have only stable code (released code) in the master branch!!**  
+ 
 `$ git branch`  
 \> _show branch list_  
 
