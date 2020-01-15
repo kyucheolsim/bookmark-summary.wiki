@@ -1,13 +1,16 @@
-## History
+## Commit History
 `$ git log --oneline`  
 `$ git log --pretty=oneline`  
 `$ git log -p -2`  
-\> _the difference (--patch) and the last two entries_  
+\> _show the difference (--patch) of the last two entries_  
 `$ git log --graph  `  
-\> _ASCII graph showing the branch and merge history_  
+\> _(ASCII graph) show the branch and merge history_  
 `$ git log --since=2.weeks `   
 \> _Options: --after / --until / --before / --author / --committer / --grep_  
-\> _Format: 1.month / '1 day' / '2020-01-15'_
+\> _Format: 1.month / '1 day' / '2020-01-15'_  
+`$ git log --oneline --graph --all`  
+\> _show how the commit history has diverged (master, branch)_  
+
 
 ## Remotes
 `$ git clone https://github.com/kyucheolsim/hello-world.git`  
@@ -20,7 +23,7 @@
 `$ git pull origin `  
 \> _fetch and merge_    
 `$ git remote show origin`  
-\> _more information about a particular remote_    
+\> _show more information about a particular remote_    
 `$ git push origin master`  
 \> _push data to remote branch_    
 
@@ -29,20 +32,47 @@
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
 `$ git tag -a v0.1.1 -m "first tag"`  
-\> _annotated tag (shows tagger name/email/date/tagging message)_  
+\> _create an annotated tag (shows tagger name/email/date/tagging message)_  
 `$ git log --pretty=oneline`  
 \> _check commit history_    
 `$ git tag -a v0.1.0 53e3b58e`  
-\> _annotated tag with a specific commit checksum_    
+\> _create an annotated tag with a specific commit checksum_    
 `$ git show v0.1.0`  
 `$ git push origin v0.1.0 `  
 \> _push a tag_    
 `$ git push origin --tags`  
 \> _push all tags_    
 `$ git checkout -b branch_v1.0.0 v1.0.0`  
-\> _create a new branch starting at v1.0.0_    
+\> _create and checkout a new branch starting at v1.0.0_    
 `$ git tag v0.1.2-lw`  
-\> _lightweight tag_  
+\> _create a lightweight tag_  
+`$ git tag -d v0.1.0`  
+\> _delete a tag_  
+
+## Branches
+`$ git branch branch_test`  
+\> _create a branch_  
+`$ git checkout branch_test`  
+\> _checkout a branch_  
+`$ git checkout -b branch_test`  
+\> _create and checkout a branch at the same time_  
+`$ git branch -d branch_test`  
+\> _delete a branch_  
+`$ git branch --list "*test*"`  
+\> _list branches_  
+`$ git log --oneline --graph --all`  
+\> _show both master and branch_  
+`$ git checkout master`  
+`$ git merge branch_test`  
+`$ git branch -d branch_test`  
+\> _merge branch_test into master and delete branch_test_    
+`$ git merge --abort`  
+\> _abort the merge (conflict)_  
+`$ vi <unmerged_file>`  
+\> _<<<<<<< HEAD: HEAD version, >>>>>>> branch_test: Branch version_  
+`$ git mergetool --tool=<tool>`  
+\> _run mergetool_  
+
 
 ## Aliases
 `$ git config --local alias.st status`  
