@@ -109,6 +109,10 @@
 \> _create and checkout a branch at the same time_  
 \> _start_point: tag, branch name, commit id_   
 
+`$ git checkout -b <branch> <remote>/<branch>`  
+`$ git checkout --track <remote>/<branch>`  
+\> _create and checkout a tracking branch_  
+
 `$ git branch -d branch_test`  
 \> _delete a branch_  
 
