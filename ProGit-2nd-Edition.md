@@ -18,27 +18,38 @@
 
 
 ## Remotes
-`$ git clone https://github.com/kyucheolsim/hello-world.git`  
+`$ git clone [-o <remote_name>] [-b <branch_name>] https://github.com/kyucheolsim/hello-world.git [<directory>]`  
+\> _clone a repository into a new directory (origin/master)_  
 
 `$ git remote add hello https://github.com/kyucheolsim/hello-world.git`  
+\> _add a remote for the repository at url_  
 
 `$ git remote -v`  
+\> _show remote url after name_  
 
-`$ git remote rename hello hello-world`  
+`$ git remote rename <old> <new>`  
+\> _rename the remote named \<old\> to \<new\>_  
 
-`$ git remote remove hello-world`  
-
+`$ git remote remove <name>`  
+\> _remove the remote named \<name\>_  
+ 
 `$ git fetch origin`  
-\> _fetch only_    
+\> _fetch only (synchronize with a given remote)_    
 
 `$ git pull origin `  
 \> _fetch and merge_    
 
-`$ git remote show origin`  
-\> _show more information about a particular remote_    
-
 `$ git push origin master`  
 \> _push data to remote branch_    
+
+`$ git push --delete [<branch> | <tag>]`  
+\> _delete a remote branch or tag_  
+
+`$ git ls-remote origin`  
+\> _show remote references_  
+
+`$ git remote show origin`  
+\> _show more information about a particular remote_    
 
 ## Tagging
 **commit before tagging!!**  
@@ -82,6 +93,9 @@
 `$ git branch -v`  
 \> _show branch list with last commit message_  
 
+`$ git fetch --all; git branch -vv`  
+\> _show tracking branches_  
+
 `$ git branch --merged/--no-merged [<branch_name>]`  
 \> _show branches already merged (not yet merged) into the current branch (or a specific branch)_  
 
@@ -91,8 +105,9 @@
 `$ git checkout branch_test`  
 \> _checkout a branch_  
 
-`$ git checkout -b branch_test`  
+`$ git checkout -b branch_test [<start_point>]`  
 \> _create and checkout a branch at the same time_  
+\> _start_point: tag, branch name, commit id_   
 
 `$ git branch -d branch_test`  
 \> _delete a branch_  
@@ -118,7 +133,17 @@
 \> _run mergetool such as vimdiff, vimdiff2, vimdiff3_  
 
 
-## Aliases
+## Settings & Aliases
+`$ git config --list`  
+\> _show all the settings_  
+
+`$ git config (--local | --global) user.name "John Doe"`  
+`$ git config (--local | --global) user.email johndoe@example.com`  
+\> _set your user name and email address_  
+
+`$ git config (--local | --global) credential.helper cache`  
+\> _keep credentials in memory for a few minutes_  
+
 `$ git config (--local | --global) alias.st status`  
 
 `$ git config (--local | --global) alias.last 'log -1 HEAD'`  
