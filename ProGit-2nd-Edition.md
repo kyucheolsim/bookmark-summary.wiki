@@ -68,6 +68,7 @@
 \> _fetch only (synchronize with a given remote)_    
 
 `$ git pull origin `  
+`$ git pull origin --rebase`  
 \> _fetch and merge_    
 
 `$ git push origin master`  
@@ -189,6 +190,9 @@
 
 `$ git config color.ui true`  
 \> _display color output_  
+
+`$ git config --global pull.rebase true`  
+\> _make --rebase the default_  
 
 `$ git config (--local | --global) user.name "John Doe"`  
 `$ git config (--local | --global) user.email johndoe@example.com`  
