@@ -84,7 +84,7 @@
 
 
 ## Tagging
-**commit before tagging!!**  
+**commit before tagging !!!**  
 
 `$ git tag -l`  
 `$ git tag -l "v0.1.1*"`  
@@ -97,6 +97,7 @@
 \> _create an annotated tag with a specific commit checksum_    
 
 `$ git show v0.1.0`  
+\> _show tag and commit information_  
 
 `$ git push origin v0.1.0 `  
 \> _push a tag_    
@@ -113,9 +114,13 @@
 `$ git tag -d v0.1.0`  
 \> _delete a tag_  
 
+`$ git push --delete [<branch> | <tag>]`  
+\> _delete a remote branch or tag_  
+
 
 ## Branches
-**have only stable code (released code) in the master branch!!**  
+**create a branch when you need to make changes (checkout -b <branch_name>)**  
+**have only stable code (released code) in the master branch !!!**  
  
 `$ git branch`  
 \> _show branch list_  
@@ -184,6 +189,9 @@
 
 `$ git config (--local | --global) credential.helper cache`  
 \> _keep credentials in memory for a few minutes_  
+
+`$ git config (--local | --global) alias.unstage 'reset HEAD --'`  
+\> _unstage a staged_file_  
 
 `$ git config (--local | --global) alias.st status`  
 
