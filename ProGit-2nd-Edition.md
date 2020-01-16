@@ -1,3 +1,17 @@
+## States
+**modified, staged, committed**
+
+## Installing
+`$ sudo apt-get install git`  
+\> _Ubuntu/Debian_  
+
+`$ sudo yum install git`  
+`$ sudo dnf install git`  
+\> _Fedora (up to Fedora 21, Fedora 22 and later)_  
+
+`$ git --version`  
+
+
 ## Commit History
 `$ git log --oneline`  
 `$ git log --pretty=oneline`  
@@ -15,6 +29,23 @@
 
 `$ git log --oneline --graph --all`  
 \> _show how the commit history has diverged (master, branch)_  
+
+
+## Undoing
+`$ git commit -m 'initial commit'`  
+`$ git add <another_file>`  
+`$ git commit --amend`  
+\> _redo a commit (overwrite the previous commit)_  
+
+`$ git reset HEAD <added_file>`  
+\> _unstage <added_file> (staged -> unstaged)_  
+
+`$ git checkout -- <file_name>`  
+\> _discard changes in working directory (unstaged file only)_  
+
+`$ git fetch origin`  
+`$ git reset --hard origin/master`  
+\> _discard everything changed !!! (reset to origin/master)_  
 
 
 ## Remotes
@@ -51,6 +82,7 @@
 `$ git remote show origin`  
 \> _show more information about a particular remote_    
 
+
 ## Tagging
 **commit before tagging!!**  
 
@@ -60,9 +92,6 @@
 
 `$ git tag -a v0.1.1 -m "first tag"`  
 \> _create an annotated tag (shows tagger name/email/date/tagging message)_  
-
-`$ git log --pretty=oneline`  
-\> _show commit history_    
 
 `$ git tag -a v0.1.0 53e3b58e`  
 \> _create an annotated tag with a specific commit checksum_    
@@ -83,6 +112,7 @@
 
 `$ git tag -d v0.1.0`  
 \> _delete a tag_  
+
 
 ## Branches
 **have only stable code (released code) in the master branch!!**  
@@ -119,9 +149,6 @@
 `$ git branch --list "*test*"`  
 \> _list branches_  
 
-`$ git log --oneline --graph --all`  
-\> _show both master and branch_  
-
 `$ git checkout master`  
 `$ git merge branch_test`  
 `$ git branch -d branch_test`  
@@ -136,10 +163,20 @@
 `$ git mergetool --tool=<tool>`  
 \> _run mergetool such as vimdiff, vimdiff2, vimdiff3_  
 
+`$ git diff branch_one branch_two`  
+\> _show the difference between branch_one and branch_two_  
 
 ## Settings & Aliases
+**--global: ~/.gitconfig, --local: .git/config**  
+
+`$ git config --show-origin user.name`  
+\> _show origin for the value_  
+
 `$ git config --list`  
 \> _show all the settings_  
+
+`$ git config color.ui true`  
+\> _display color output_  
 
 `$ git config (--local | --global) user.name "John Doe"`  
 `$ git config (--local | --global) user.email johndoe@example.com`  
