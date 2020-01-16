@@ -73,6 +73,9 @@
 `$ git push origin master`  
 \> _push data to remote branch_    
 
+`$ git push origin [<local_branch>:<remote_branch>]`  
+\> _push local_branch to remote_branch_  
+
 `$ git push --delete [<branch> | <tag>]`  
 \> _delete a remote branch or tag_  
 
@@ -119,8 +122,9 @@
 
 
 ## Branches
-**create a branch when you need to make changes (checkout -b <branch_name>)**  
+**create a branch when you need to make changes (`git checkout -b <branch_name>`)**  
 **have only stable code (released code) in the master branch !!!**  
+**`git checkout <branch>` will change files in your working directory**  
  
 `$ git branch`  
 \> _show branch list_  
@@ -147,6 +151,9 @@
 `$ git checkout -b <branch> <remote>/<branch>`  
 `$ git checkout --track <remote>/<branch>`  
 \> _create and checkout a tracking branch_  
+
+`$ git branch (-u | --set-upstream-to) origin/<remote_branch>`  
+\> _set a local branch to a remote branch (change the upstream branch)_  
 
 `$ git branch -d branch_test`  
 \> _delete a branch_  
