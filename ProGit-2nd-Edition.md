@@ -213,3 +213,13 @@
 `$ git config (--local | --global) alias.log.graph 'log --oneline --graph --all'`  
 
 `$ git config (--local | --global) --unset alias.name`  
+
+## SSH
+**add your SSH public key (id_rsa.pub) to the `~/.ssh/authorized_keys` file of the remote account**  
+
+`$ ssh-keygen`  
+\> _generate a new SSH key_  
+
+`$ ls ~/.ssh`  
+`authorized_keys  config  id_rsa  id_rsa.pub  known_hosts`  
+\> _check to see if you have a key_  
