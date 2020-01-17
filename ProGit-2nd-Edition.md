@@ -217,6 +217,14 @@
 ## SSH
 **add your SSH public key (id_rsa.pub) to the `~/.ssh/authorized_keys` file of the remote account**  
 
+`$ sudo adduser useraccount`  
+`$ su useraccount`  
+`$ cd`  
+`$ mkdir .ssh && chmod 700 .ssh`  
+`$ touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys`  
+`$ cat user.id_rsa.pub >> ~/.ssh/authorized_keys`  
+\> _create a user account and a .ssh directory for that user_  
+
 `$ ssh-keygen`  
 \> _generate a new SSH key_  
 
