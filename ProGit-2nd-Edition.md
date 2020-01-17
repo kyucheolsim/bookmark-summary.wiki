@@ -11,6 +11,58 @@
 
 `$ git --version`  
 
+## Basics
+`$ git init`  
+\> _initialize a repository_  
+
+`$ git status [-s]`  
+\> _show which files are in which states (-s for short status)_  
+
+`$ git add <new_file>`  
+\> _track a new/modified file (stage a new/modified file)_  
+
+`$ git reset HEAD <file>`  
+\> _unstage the file_  
+
+`$ git checkout -- <file>`  
+\> _discard changes in working directory_  
+
+`$ git commit -m "initial commit"`  
+`$ git commit -a -m "initial commit"`  
+\> _commit changes_  
+
+`$ git diff [<path> <path>]`  
+\> _compare what is in your working directory with what is in your staging area_  
+
+`$ git diff (--staged / --cached) [<path> <path>]`  
+\> _compare your staged changes to your last commit_  
+
+`$ git diff --check`  
+\> _show possible whitespace errors_  
+
+`$ git rm [-f] <file>`  
+\> _remove a file from your staging area and from your working directory !!!_  
+
+`$ git rm --cached <file>`  
+`$ git rm --cached log/\*.log`  
+\> _remove a file from your staging area (keep the file in your working directory)_  
+
+`$ git mv <old_file> <new_file>`  
+`$ mv <old_file> <new_file>`  
+`$ git rm <old_file>`  
+`$ git add <new_file>`  
+\> _move (rename) a file_  
+
+`$ cat .gitignore`  
+`# ignore this line`  
+`*~`  
+`*.[ao]`  
+`*.so`  
+`!must_include.so`  
+`.venv/`  
+`venv/`  
+\> _ignore files_  
+
 
 ## Commit History
 `$ git log --oneline`  
