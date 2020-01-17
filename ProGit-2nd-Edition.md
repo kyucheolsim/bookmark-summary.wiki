@@ -48,6 +48,8 @@
 \> _remove a file from your staging area (keep the file in your working directory)_  
 
 `$ git mv <old_file> <new_file>`  
+\> _move (rename) a file_  
+
 `$ mv <old_file> <new_file>`  
 `$ git rm <old_file>`  
 `$ git add <new_file>`  
@@ -82,6 +84,8 @@
 `$ git log --oneline --graph --all`  
 \> _show how the commit history has diverged (master, branch)_  
 
+`$ git log master..origin/master`  
+\> _log filter (commit range)_  
 
 ## Undoing
 `$ git commit -m 'initial commit'`  
@@ -119,6 +123,9 @@
 `$ git fetch origin`  
 \> _fetch only (synchronize with a given remote)_    
 
+`$ git merge origin/master`  
+\> _merge origin/master into your local master_  
+
 `$ git pull origin `  
 `$ git pull origin --rebase`  
 \> _fetch and merge_    
@@ -126,7 +133,7 @@
 `$ git push origin master`  
 \> _push data to remote branch_    
 
-`$ git push origin [<local_branch>:<remote_branch>]`  
+`$ git push [-u | --set-upstream] origin [<local_branch>:<remote_branch>]`  
 \> _push local_branch to remote_branch_  
 
 `$ git push --delete [<branch> | <tag>]`  
