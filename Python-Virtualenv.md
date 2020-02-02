@@ -15,10 +15,11 @@
 `$ sudo apt-get update`  
 `$ sudo apt-get -y upgrade`  
 `$ sudo apt-get install -y python3-pip`  
-`$ sudo pip3 install --upgrade pip`  
 `$ sudo apt-get install build-essential libssl-dev libffi-dev python-dev`  
 \> _There are a few more packages and development tools to install for a robust set-up_  
 `$ sudo apt-get install -y python3-venv`  
+`$ sudo pip3 install --upgrade pip`  
+\> _upgrade pip to the latest version_  
 
 ### Create
 `$ python3 -m venv venv`  
