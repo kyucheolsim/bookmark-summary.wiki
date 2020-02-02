@@ -26,3 +26,10 @@
 `$ pip install --upgrade pip`  
 `$ ...`  
 `$ deactivate`  
+
+### Migrate
+`$ source venv/bin/activate`  
+`$ pip freeze > migrate.package.venv`  
+`$ ...`  
+`$ source venv/bin/activate`  
+`$ pip install –r migrate.package.venv`  
