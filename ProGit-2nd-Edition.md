@@ -41,11 +41,15 @@
 \> _show possible whitespace errors_  
 
 `$ git rm [-f] <file>`  
+`$ git rm -r <directory>`    
 \> _remove a file from your staging area and from your working directory !!!_  
 
 `$ git rm --cached <file>`  
 `$ git rm --cached log/\*.log`  
+`$ git rm --cached -r <directory>`  
 \> _remove a file from your staging area (keep the file in your working directory)_  
+`$ git commit -m "file removed"`  
+
 
 `$ git mv <old_file> <new_file>`  
 \> _move (rename) a file_  
