@@ -5,6 +5,10 @@
 `$ sudo pip install virtualenv`  
 
 ### Create
+`$ virtualenv venv`  
+`$ source venv/bin/activate`   
+`$ ...`   
+`$ deactivate `   
 `$ python2 -m virtualenv venv`  
 `$ source venv/bin/activate`  
 `$ ...`  
